@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        body {
+            background-color: rgb(233, 230, 230);
+            padding: 10px;
+        }
+        header {
+            background-color: maroon;
+            padding: 20px;
+            text-align: center;
+        }
+        nav ul {
+            list-style-type: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+        }
+        section {
+            margin: 20px 0;
+            background-color: gray;
+            padding: 10px;
+            border-radius: 5px;
+            box-shadow: 0 0 5px ;
+        }
+        h2 {
+            color: maroon;
+            text-align: center;
+        }
+        p {
+            text-align: center;
+        }
+        img {
+            display: block;
+            margin: 0 auto;
+            max-width: 100%;
+            height: auto;
+            border-radius: 5px;
+        }
+        div.project {
+            margin: 10px 0;
+            padding: 10px;
+            background-color: lightgray;
+            border-radius: 5px;
+        }
+        h3 {
+            color: maroon;
+            text-align: center;
+        }
+        iframe {
+            display: block;
+            margin: 0 auto;
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+            height: 315px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+        label {
+            margin: 5px 0;
+            display: block;
+            text-align: center;
+            font-weight: bold;
+        }
+        input, textarea {
+            margin: 5px 0;
+            padding: 10px;
+            border-radius: 5px;
+            border: 3px solid black;
+        }
+        input[type="submit"] {
+            background-color: maroon;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: bold;
+        }
+        input[type="submit"]:hover {
+            background-color: darkred;
+        }
+        footer {
+            background-color: maroon;
+            color: white;
+            text-align: center;
+            padding: 2px;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</li>
+                <li><a href="#about">About Me</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <h2 id="home">Welcome to My Portfolio</h2>
+        <img src="/Static/Image/Portfolio.jpeg" alt="Portfolio Image" style="display: block; margin: 0 auto; max-width: 100%; height: auto;">
+        <p>This is a showcase of my work and skills as a web developer.</p>
+    </section>
+    <section>
+        <h2 id="about">About Me</h2>
+        <img src="/Static/Image/avatar-icon-male-user-person-profile-symbol-vector-20910838.avif" alt="About Me Image" style="display: block; margin: 0 auto; max-width: 100%; height: auto;">
+        <p>Hello! I'm a passionate web developer with experience in creating dynamic and responsive websites.</p>
+    </section>
+    <section>
+        <h2 id="projects">Projects</h2>
+        <div class="project">
+            <h3>Portfolio Project</h3>
+            <p>This is a simple portfolio project built with HTML and CSS.</p>
+            <iframe width="100%" height="315" src="https://www.youtube.com/embed/Tbal1mlwyPo?si=kXu-zK3p2yZCdaRN" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+        <div class="project">
+            <h3>Project 2</h3>
+            <p>This is a description of Project 2.</p>
+        </div>
+    </section>
+    <section>
+        <h2 id="contact">Contact</h2>
+        <form action="submit_form.php" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required><br>
+            <label for="number">Phone Number:</label>
+            <input type="number" id="number" name="number" required><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br>
+            <label for="message">Message:</label><br>
+            <textarea id="message" name="message" rows="5" required></textarea><br>
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+</body>
+<footer>
+    <p>&copy; 2023 My Portfolio. All rights reserved.</p>
+</footer>
+</html>
